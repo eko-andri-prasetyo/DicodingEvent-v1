@@ -1,0 +1,14 @@
+\
+@echo off
+setlocal
+set DIR=%~dp0
+set CLASSPATH=%DIR%\gradle\wrapper\gradle-wrapper.jar
+
+if not "%JAVA_HOME%"=="" (
+  set JAVA_EXE=%JAVA_HOME%\bin\java.exe
+) else (
+  set JAVA_EXE=java
+)
+
+"%JAVA_EXE%" -classpath "%CLASSPATH%" org.gradle.wrapper.GradleWrapperMain %*
+endlocal

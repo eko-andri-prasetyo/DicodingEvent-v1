@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Dicoding Event</string>
+
+    <string name="title_home">Home</string>
+    <string name="title_upcoming">Upcoming</string>
+    <string name="title_finished">Finished</string>
+    <string name="title_detail">Detail Event</string>
+    <string name="title_search">Search</string>
+
+    <string name="section_upcoming">Upcoming</string>
+    <string name="section_finished">Finished</string>
+
+    <string name="event_image">Event image</string>
+
+    <string name="retry">Coba Lagi</string>
+    <string name="error_generic">Terjadi kesalahan. Periksa koneksi internet Anda.</string>
+
+    <string name="search_hint">Cari event (contoh: devcoach)</string>
+
+    <string name="owner_format">Penyelenggara: %1$s</string>
+    <string name="begin_time_format">Waktu: %1$s</string>
+    <string name="remaining_quota_format">Sisa kuota: %1$d</string>
+    <string name="open_link">Buka Link Event</string>
+</resources>
